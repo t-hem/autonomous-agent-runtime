@@ -1,0 +1,5 @@
+model,power_limit,clock_cap,completed,model_ttft_s_mean,model_ttft_s_p50,model_ttft_s_p90,mean_prompt_tokens,mean_uncached_prompt_tokens,prefill_tok_per_s_median,generation_tok_per_s_median,gpu_samples,avg_power_w_during_inference,p99_power_w_instant,peak_power_w_instant,avg_sm_clock_mhz_during_inference,avg_core_temp_c_during_inference,p99_hotspot_temp_c
+35B MoE,280 W,none,2066,1.76,1.71,2.39,17295.0,4076.0,2764.0,109.7,67367,270.4,311.4,351.1,1635.0,67.8,
+35B MoE,250 W,none,6809,1.96,1.9,2.67,18739.0,4167.0,2564.0,104.6,227063,244.1,284.5,422.1,1492.0,66.8,97.0
+35B MoE,250 W,1605 MHz,96,1.65,1.74,2.18,15601.0,3834.0,2679.0,100.7,3333,236.1,261.1,265.4,1470.0,65.7,95.0
+35B MoE,250 W,1400 MHz,5349,1.95,1.86,2.67,17531.0,4132.0,2532.0,94.0,189958,225.4,248.9,254.4,1394.0,64.5,94.0

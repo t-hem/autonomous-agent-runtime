@@ -1,0 +1,6 @@
+configuration,model_class,model_ttft_s_n,model_ttft_s_mean,model_ttft_s_p50,model_ttft_s_p90,model_ttft_s_p95,model_ttft_s_p99,mean_prompt_tokens,cache_stats_n,mean_cached_prompt_tokens,mean_uncached_prompt_tokens,prefill_tok_per_s_median,generation_tok_per_s_median
+Migration,27B dense + hosted fallback,7569,7.87,7.07,12.24,15.32,24.54,17554.0,5646,11508.0,6243.0,1097.0,55.1
+Cache restructuring,27B dense,17752,4.34,4.37,5.94,6.69,9.35,19793.0,17801,15922.0,3871.0,1032.0,49.6
+Dense reference,27B dense,3474,4.16,4.11,5.7,6.5,8.86,18092.0,3504,14266.0,3826.0,1075.0,54.1
+MoE evaluation,35B MoE,4169,1.84,1.81,2.51,2.76,3.58,18205.0,4186,14043.0,4162.0,2689.0,107.0
+Recent MoE,35B MoE,3771,1.92,1.86,2.68,2.99,3.77,18012.0,3796,13943.0,4069.0,2512.0,95.1
